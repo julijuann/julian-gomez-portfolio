@@ -19,7 +19,7 @@ Open http://localhost:8000. You can also open index.html directly.
 - Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
 - Publish only the public resume: omit personal phone/email, employer metrics, and internal implementation details. The original detailed resume is not part of this repository.
 - A LinkedIn portrait was not accessible. The introduction uses a text layout until an approved image is supplied.
-- No Stats 140XP project materials were supplied, so the experience section fulfills the experience/project requirement.
+- Detect to Protect is summarized from the supplied Team 7 report, poster, and presentation. Findings are credited to the team; no individual role is claimed. Full project documents are not published.
 
 ## GitHub Pages
 
@@ -33,7 +33,7 @@ GitHub Pages is configured to publish main from the repository root.
 
 - Reproducible site: static source, no installation or build required.
 - Name and contact: Julian Gomez, LinkedIn, and GitHub.
-- Description: UCLA education and three substantive experience entries.
+- Description: UCLA education, three experience entries, and a STATS 140XP team project.
 - Resume: view and download links to the attached PDF.
 
 ## Verification
