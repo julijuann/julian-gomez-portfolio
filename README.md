@@ -14,7 +14,9 @@ Open http://localhost:8000. You can also open index.html directly.
 
 ## Update
 
-- Edit index.html for introduction, education, experience, and contact links.
+- Edit index.html for introduction, education, contact, and page previews.
+- Edit experience.html for roles and expandable work summaries.
+- Edit project.html for Detect to Protect and its expandable research notes.
 - Edit styles.css for layout, colors, and typography.
 - Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
 - Publish only the public resume: omit personal phone/email, employer metrics, and internal implementation details. The original detailed resume is not part of this repository.
@@ -47,3 +49,7 @@ The live site and resume returned HTTP 200, and the hosted resume is checked aga
 ## Development
 
 Make small commits for actual changes: content, styling, accessibility, or documentation. Use current dates and descriptive messages. Do not fabricate or backdate development history. The design uses an original blue minimalist layout, without copied reference-site code or UCLA logos.
+
+## Multi-page navigation
+
+Home, Experience, and Project are standalone HTML pages with shared styling. All links are relative for GitHub Pages subpath support. Native details/summary elements provide keyboard-accessible disclosures without JavaScript. Cross-page links, assets, unique IDs, active-page labels, and disclosure markup are checked across all three pages. Browser-based rendering remains unverified in this environment.
