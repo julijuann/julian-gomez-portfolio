@@ -2,3 +2,5 @@
 
 /* Keep content comfortable at narrow widths and browser zoom. */
 .hero-copy,.role-meta,.section-copy{min-width:0}a{overflow-wrap:anywhere}.role-meta h3{color:var(--accent)}.button{border-radius:5px}.wordmark{letter-spacing:-.025em}@media(max-width:600px){h1{font-size:clamp(2.8rem,12vw,3.6rem)}.hero-note{padding:24px}.hero{padding-block:48px}.hero-note p{font-weight:600}.eyebrow{letter-spacing:.08em}.contact p br{display:none}}
+
+.project-card{display:grid;grid-template-columns:1fr 1.35fr;gap:64px;padding:36px;background:#eaf2fa;border:1px solid var(--line);border-radius:8px}.project-meta h3{font-size:1.45rem;letter-spacing:-.025em;line-height:1.35}.project-meta>.muted{font-size:.9rem}.project-copy p{margin:0 0 20px}.project-copy p:last-child{margin-bottom:0}.project-finding{border-top:1px solid #c7d8e8;padding-top:20px}.project-finding strong{color:var(--accent)}nav{flex-wrap:wrap}@media(max-width:850px){.project-card{gap:32px;padding:28px}}@media(max-width:600px){.project-card{grid-template-columns:1fr;gap:20px;padding:24px}.header nav{gap:12px 20px}.project-meta .tag{margin-bottom:0}.project-meta>.muted{margin-bottom:0}}
