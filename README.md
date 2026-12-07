@@ -20,7 +20,7 @@ Open http://localhost:8000. You can also open index.html directly.
 - Edit styles.css for layout, colors, and typography.
 - Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
 - Publish only the public resume: omit personal phone/email, employer metrics, and internal implementation details. The original detailed resume is not part of this repository.
-- A LinkedIn portrait was not accessible. The introduction uses a text layout until an approved image is supplied.
+- The home-page portrait is the owner-supplied assets/julian-gomez.png. Keep its square framing; update the HTML dimensions and alt text if replacing it.
 - Detect to Protect is summarized from the supplied Team 7 report, poster, and presentation. Findings are credited to the team. Julian created the poster and contributed research, as confirmed by him. Full project documents are not published.
 
 ## GitHub Pages
