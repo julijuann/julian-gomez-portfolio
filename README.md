@@ -1,6 +1,6 @@
 # Julian Gomez — personal portfolio
 
-A responsive, buildless portfolio for UCLA Stats 140XP, built with semantic HTML and CSS. No packages, JavaScript, external fonts, or build step are required.
+A responsive, buildless portfolio for UCLA Stats 140XP, built with semantic HTML and CSS. No packages, external fonts, or build step are required. Optional vanilla JavaScript adds a persistent theme toggle, entrance animations, and pointer glows; all content and links work without it.
 
 ## Preview
 
@@ -53,3 +53,9 @@ Make small commits for actual changes: content, styling, accessibility, or docum
 ## Multi-page navigation
 
 Home, Experience, and Project are standalone HTML pages with shared styling. All links are relative for GitHub Pages subpath support. Native details/summary elements provide keyboard-accessible disclosures without JavaScript. Cross-page links, assets, unique IDs, active-page labels, and disclosure markup are checked across all three pages. Browser-based rendering remains unverified in this environment.
+
+## Theme and motion
+
+Dark blue is the default. theme.js restores a saved light/dark preference before rendering; interactions.js manages the toggle and decorative effects. Storage failures are handled. Reduced-motion preferences disable animations and pointer effects. No analytics or external scripts are loaded. Theme toggling was tested with storage enabled and blocked; cross-page assets and links passed checks. Browser visual testing remains unverified.
+
+The public LinkedIn profile could not be retrieved, so no additional LinkedIn claims were added.
