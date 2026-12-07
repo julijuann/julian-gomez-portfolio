@@ -17,7 +17,7 @@ Open http://localhost:8000. You can also open index.html directly.
 - Edit index.html for introduction, education, experience, and contact links.
 - Edit styles.css for layout, colors, and typography.
 - Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
-- The owner approved the supplied resume, its contact details, and its metrics for public release.
+- Publish only the public resume: omit personal phone/email, employer metrics, and internal implementation details. The original detailed resume is not part of this repository.
 - A LinkedIn portrait was not accessible. The introduction uses a text layout until an approved image is supplied.
 - No Stats 140XP project materials were supplied, so the experience section fulfills the experience/project requirement.
 
@@ -38,8 +38,12 @@ GitHub Pages is configured to publish main from the repository root.
 
 ## Verification
 
-Local HTTP checks passed for the page, stylesheet, and PDF. All local links and section anchors resolve, and the PDF matches the approved source byte-for-byte. LinkedIn and GitHub destinations match the supplied URL and connected account. Automated mobile/desktop rendering and keyboard testing could not complete because Chrome failed to launch in the execution environment.
+Local HTTP checks passed for the page, stylesheet, and PDF. All local links and section anchors resolve, and the public PDF was rendered and visually reviewed. LinkedIn and GitHub destinations match the supplied URL and connected account. Automated mobile/desktop rendering and keyboard testing could not complete because Chrome failed to launch in the execution environment.
 
 Live site (verified): https://julijuann.github.io/julian-gomez-portfolio/
 
-The live site and resume returned HTTP 200, and the hosted resume matches the approved PDF byte-for-byte.
+The live site and resume returned HTTP 200, and the hosted resume is checked against the current public PDF.
+
+## Development
+
+Make small commits for actual changes: content, styling, accessibility, or documentation. Use current dates and descriptive messages. Do not fabricate or backdate development history. The design uses an original blue minimalist layout, without copied reference-site code or UCLA logos.
