@@ -58,10 +58,10 @@ Home, Experience, and Projects are standalone HTML pages with shared styling. Al
 
 Dark blue is the default. theme.js restores a saved light/dark preference before rendering; interactions.js manages the toggle and decorative effects. Storage failures are handled. Reduced-motion preferences disable animations and pointer effects. No analytics or external scripts are loaded. Theme toggling was tested with storage enabled and blocked; cross-page assets and links passed checks. Browser visual testing remains unverified.
 
-The public LinkedIn profile could not be retrieved, so no additional LinkedIn claims were added.
+The public LinkedIn profile could not be retrieved; project updates use the LinkedIn text pasted by the owner.
 
 ## Project sources and publication
 
-CORSAIR Sentiment Analytics and Adaptive Assessment Modeling are summarized from the owner’s resume, without client metrics. Public Sentiment Towards AI is summarized from the team report listing Julian as an author. Detect to Protect retains Team 7 attribution and Julian’s confirmed contribution. Additional LinkedIn projects require supplied profile content because the profile is inaccessible. No new project PDFs have been published pending identification of the intended file.
+CORSAIR Sentiment Analytics and Adaptive Assessment Modeling are summarized from the owner’s resume, without client metrics. Public Sentiment Towards AI is summarized from the team report listing Julian as an author. Detect to Protect retains Team 7 attribution and Julian’s confirmed contribution. The owner supplied LinkedIn project text for Ziggma stock analysis, CORSAIR, adaptive assessment, café recommendations, and AI sentiment research. The original Public Sentiment Towards AI report is published unchanged with explicit owner approval. The adaptive assessment start month differs between the resume (October) and LinkedIn (September), so the website uses the undisputed year, 2025.
 
 Hosting verified December 9, 2026: GitHub Pages serves the main branch at the repository root, HTTPS is enforced, and the deployment is successful. Pushing to main triggers the next Pages build; no separate server or paid hosting is needed for this static site.

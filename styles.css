@@ -24,3 +24,5 @@ body{background:radial-gradient(ellipse at 85% 0,var(--glow),transparent 650px),
 @media print{:root{--paper:white;--navy:#142f49;--muted:#526579;--accent:#246393;--line:#d6e1eb;--surface:white;--surface-soft:white;color-scheme:light}body{background:white}.theme-toggle{display:none}*,*::before,*::after{animation:none!important;box-shadow:none!important}}
 
 .additional-projects{display:grid;gap:28px;padding-bottom:16px}.project-name{font-size:1.6rem;line-height:1.2;letter-spacing:-.03em;margin:0 0 16px}.project-card{scroll-margin-top:24px}.project-copy details>p{padding:0 2px 20px;color:var(--muted)}
+
+.project-downloads{flex-wrap:wrap;gap:16px 24px}.project-downloads .button{font-size:.9rem}
