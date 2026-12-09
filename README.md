@@ -16,7 +16,7 @@ Open http://localhost:8000. You can also open index.html directly.
 
 - Edit index.html for introduction, education, contact, and page previews.
 - Edit experience.html for roles and expandable work summaries.
-- Edit project.html for Detect to Protect and its expandable research notes.
+- Edit project.html for project summaries, section anchors, and expandable research notes.
 - Edit styles.css for layout, colors, and typography.
 - Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
 - Publish only the public resume: omit personal phone/email, employer metrics, and internal implementation details. The original detailed resume is not part of this repository.
@@ -52,10 +52,16 @@ Make small commits for actual changes: content, styling, accessibility, or docum
 
 ## Multi-page navigation
 
-Home, Experience, and Project are standalone HTML pages with shared styling. All links are relative for GitHub Pages subpath support. Native details/summary elements provide keyboard-accessible disclosures without JavaScript. Cross-page links, assets, unique IDs, active-page labels, and disclosure markup are checked across all three pages. Browser-based rendering remains unverified in this environment.
+Home, Experience, and Projects are standalone HTML pages with shared styling. All links are relative for GitHub Pages subpath support. Native details/summary elements provide keyboard-accessible disclosures without JavaScript. Cross-page links, assets, unique IDs, active-page labels, and disclosure markup are checked across all three pages. Browser-based rendering remains unverified in this environment.
 
 ## Theme and motion
 
 Dark blue is the default. theme.js restores a saved light/dark preference before rendering; interactions.js manages the toggle and decorative effects. Storage failures are handled. Reduced-motion preferences disable animations and pointer effects. No analytics or external scripts are loaded. Theme toggling was tested with storage enabled and blocked; cross-page assets and links passed checks. Browser visual testing remains unverified.
 
 The public LinkedIn profile could not be retrieved, so no additional LinkedIn claims were added.
+
+## Project sources and publication
+
+CORSAIR Sentiment Analytics and Adaptive Assessment Modeling are summarized from the owner’s resume, without client metrics. Public Sentiment Towards AI is summarized from the team report listing Julian as an author. Detect to Protect retains Team 7 attribution and Julian’s confirmed contribution. Additional LinkedIn projects require supplied profile content because the profile is inaccessible. No new project PDFs have been published pending identification of the intended file.
+
+Hosting verified December 9, 2026: GitHub Pages serves the main branch at the repository root, HTTPS is enforced, and the deployment is successful. Pushing to main triggers the next Pages build; no separate server or paid hosting is needed for this static site.
