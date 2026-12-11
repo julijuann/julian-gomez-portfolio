@@ -1,67 +1,69 @@
 # Julian Gomez — personal portfolio
 
-A responsive, buildless portfolio for UCLA Stats 140XP, built with semantic HTML and CSS. No packages, external fonts, or build step are required. Optional vanilla JavaScript adds a persistent theme toggle, entrance animations, and pointer glows; all content and links work without it.
+A portfolio for UCLA STATS 140XP featuring education, experience, six projects, a portrait, contact links, and a downloadable resume.
 
-## Preview
+- **Website:** https://julijuann.github.io/julian-gomez-portfolio/
+- **Repository:** https://github.com/julijuann/julian-gomez-portfolio
 
-From a fresh clone, enter the repository directory and run:
+Built with static HTML, CSS, and optional vanilla JavaScript. No package installation, external fonts, backend, or build step is required.
+
+## Run locally
+
+Install Python 3, then:
 
 ```sh
+git clone https://github.com/julijuann/julian-gomez-portfolio.git
+cd julian-gomez-portfolio
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. You can also open index.html directly.
+Open http://localhost:8000. Stop the server with Ctrl+C.
 
-## Update
+## Files and editing
 
-- Edit index.html for introduction, education, contact, and page previews.
-- Edit experience.html for roles and expandable work summaries.
-- Edit project.html for project summaries, section anchors, and expandable research notes.
-- Edit styles.css for layout, colors, and typography.
-- Replace assets/Julian_Gomez_Resume.pdf with an approved public resume using the same filename.
-- The resume PDF is the exact file supplied by the owner on December 10, 2026, replacing the shortened version at their explicit request. Keep website summaries high-level; do not automatically copy resume metrics into the pages.
-- The home-page portrait is the owner-supplied assets/julian-gomez.png. Keep its square framing; update the HTML dimensions and alt text if replacing it.
-- Detect to Protect is summarized from the supplied Team 7 report, poster, and presentation. Findings are credited to the team. Julian created the poster and contributed research, as confirmed by him. Full project documents are not published.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Introduction, portrait, education, page previews, and contact |
+| `experience.html` | Three experience entries with expandable details |
+| `project.html` | Six projects and the AI sentiment report links |
+| `styles.css` | Responsive layouts, dark/light palettes, and motion |
+| `theme.js` | Restores the saved theme before rendering |
+| `interactions.js` | Theme toggle, entrance animations, and pointer glows |
+| `assets/Julian_Gomez_Resume.pdf` | Owner-supplied original resume |
+| `assets/Public_Sentiment_Towards_AI.pdf` | Approved original team report |
+| `assets/julian-gomez.png` | Owner-supplied portrait |
+| `assets/favicon.svg` | Browser icon |
+| `.nojekyll` | Disables Jekyll processing on GitHub Pages |
 
-## GitHub Pages
+Keep local links relative so they work under the repository URL. Replace the resume at the same filename, and update its `?v=` value in HTML links to avoid serving an older browser-cached copy. Keep meaningful image alt text and dimensions when replacing the portrait.
 
-The site uses relative asset URLs and supports repository-subpath hosting. To reproduce the publishing configuration, select **Settings → Pages → Deploy from a branch → main → /(root)** and Save. The .nojekyll file disables Jekyll processing. No Actions workflow is required.
+## Hosting and deployment
 
-Repository: https://github.com/julijuann/julian-gomez-portfolio
+GitHub Pages publishes **main → /(root)** with HTTPS enforced. Settings → Pages → Build and deployment uses **Deploy from a branch**. GitHub runs the Pages deployment after a push to main; no separate server, hosting purchase, or custom workflow is required.
 
-GitHub Pages is configured to publish main from the repository root.
+Make focused commits for actual changes, then push to main. Check the Pages deployment in GitHub before verifying the live pages. If an update is delayed, wait for deployment completion and refresh the browser.
 
-## Rubric coverage
+## Content and privacy
 
-- Reproducible site: static source, no installation or build required.
-- Name and contact: Julian Gomez, LinkedIn, and GitHub.
-- Description: UCLA education, three experience entries, and a STATS 140XP team project.
-- Resume: view and download links to the attached PDF.
+Website descriptions intentionally stay high-level and omit employer metrics. The resume is the exact original PDF the owner requested on December 10, 2026; its contents differ from the abbreviated website descriptions. The AI sentiment report is published unchanged with explicit owner approval.
 
-## Verification
+Projects use the supplied resume, team materials, and LinkedIn text pasted by the owner. LinkedIn itself could not be retrieved. Detect to Protect credits Team 7 and Julian’s poster creation and research contribution; its full documents are not published. Adaptive Assessment uses the year 2025 because the resume and LinkedIn disagree on its starting month.
 
-Local HTTP checks passed for the page, stylesheet, and PDF. All local links and section anchors resolve, and the public PDF was rendered and visually reviewed. LinkedIn and GitHub destinations match the supplied URL and connected account. Automated mobile/desktop rendering and keyboard testing could not complete because Chrome failed to launch in the execution environment.
+## Interaction and accessibility
 
-Live site (verified): https://julijuann.github.io/julian-gomez-portfolio/
+Dark blue is the default. The optional theme toggle remembers the visitor’s choice locally; storage failures are handled. Content, navigation, and native expandable sections work without JavaScript. Motion respects reduced-motion preferences. The site includes semantic landmarks, a skip link, visible keyboard focus, descriptive links, and active-page labels. No analytics or external scripts are loaded.
 
-The live site and resume returned HTTP 200, and the hosted resume is checked against the current public PDF.
+## Assignment coverage
 
-## Development
+| Rubric item | Implementation |
+| --- | --- |
+| Working, reproducible website | Public repository, static files, local preview steps, GitHub Pages |
+| Name and contact | Julian Gomez and LinkedIn contact links |
+| Personal description and education/experience | UCLA degree, Data Science Engineering minor, three experience entries, six projects |
+| Attached CV/resume | View and download links to the supplied PDF |
 
-Make small commits for actual changes: content, styling, accessibility, or documentation. Use current dates and descriptive messages. Do not fabricate or backdate development history. The design uses an original blue minimalist layout, without copied reference-site code or UCLA logos.
+## Verification and final review
 
-## Multi-page navigation
+Verified deployment and enforced HTTPS. Checked local assets, cross-page links, anchors, unique IDs, active navigation, and disclosure markup. Tested theme switching with storage available and blocked. The live resume was compared byte-for-byte with the owner’s original PDF.
 
-Home, Experience, and Projects are standalone HTML pages with shared styling. All links are relative for GitHub Pages subpath support. Native details/summary elements provide keyboard-accessible disclosures without JavaScript. Cross-page links, assets, unique IDs, active-page labels, and disclosure markup are checked across all three pages. Browser-based rendering remains unverified in this environment.
-
-## Theme and motion
-
-Dark blue is the default. theme.js restores a saved light/dark preference before rendering; interactions.js manages the toggle and decorative effects. Storage failures are handled. Reduced-motion preferences disable animations and pointer effects. No analytics or external scripts are loaded. Theme toggling was tested with storage enabled and blocked; cross-page assets and links passed checks. Browser visual testing remains unverified.
-
-The public LinkedIn profile could not be retrieved; project updates use the LinkedIn text pasted by the owner.
-
-## Project sources and publication
-
-CORSAIR Sentiment Analytics and Adaptive Assessment Modeling are summarized from the owner’s resume, without client metrics. Public Sentiment Towards AI is summarized from the team report listing Julian as an author. Detect to Protect retains Team 7 attribution and Julian’s confirmed contribution. The owner supplied LinkedIn project text for Ziggma stock analysis, CORSAIR, adaptive assessment, café recommendations, and AI sentiment research. The original Public Sentiment Towards AI report is published unchanged with explicit owner approval. The adaptive assessment start month differs between the resume (October) and LinkedIn (September), so the website uses the undisputed year, 2025.
-
-Hosting verified December 9, 2026: GitHub Pages serves the main branch at the repository root, HTTPS is enforced, and the deployment is successful. Pushing to main triggers the next Pages build; no separate server or paid hosting is needed for this static site.
+Automated visual and keyboard browser testing could not complete because Chrome failed to launch in the execution environment. Before submission, review on a phone and desktop, tab through links, toggle themes, expand details, and open both PDFs. These manual checks remain the final review step.
