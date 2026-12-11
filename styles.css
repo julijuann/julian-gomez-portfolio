@@ -26,3 +26,5 @@ body{background:radial-gradient(ellipse at 85% 0,var(--glow),transparent 650px),
 .additional-projects{display:grid;gap:28px;padding-bottom:16px}.project-name{font-size:1.6rem;line-height:1.2;letter-spacing:-.03em;margin:0 0 16px}.project-card{scroll-margin-top:24px}.project-copy details>p{padding:0 2px 20px;color:var(--muted)}
 
 .project-downloads{flex-wrap:wrap;gap:16px 24px}.project-downloads .button{font-size:.9rem}
+
+.project-deep-dive{margin-top:24px}.project-deep-dive .detail-content h3{font-size:.95rem;margin:16px 0 8px}.project-deep-dive .detail-content p{font-size:.95rem;color:var(--muted);margin-bottom:20px}.additional-projects{margin-top:28px}
